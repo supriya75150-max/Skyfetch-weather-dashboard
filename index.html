@@ -1,21 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <title>SkyFetch Weather Dashboard</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <div class="container">
+
     <h1>SkyFetch Weather Dashboard</h1>
 
-    <div class="weather-card">
-      <h2 id="city">Loading...</h2>
-      <p id="temperature"></p>
-      <p id="description"></p>
-      <img id="icon" alt="Weather Icon" />
+    <!-- Search Section -->
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city name">
+      <button id="searchBtn">Search</button>
     </div>
+
+    <!-- Weather Display -->
+    <div id="weatherDisplay"></div>
+
   </div>
 
   <!-- Axios CDN -->
@@ -23,4 +29,5 @@
   <script src="app.js"></script>
 
 </body>
+
 </html>

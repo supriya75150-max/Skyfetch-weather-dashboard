@@ -20,3 +20,16 @@ body {
   width: 80px;
   margin-top: 10px;
 }
+#forecast{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+    gap:10px;
+    margin-top:20px;
+}
+
+.forecast-card{
+    background:#f5f5f5;
+    padding:10px;
+    border-radius:8px;
+    text-align:center;
+}
