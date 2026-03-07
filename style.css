@@ -33,3 +33,33 @@ body {
     border-radius:8px;
     text-align:center;
 }
+#recent-searches {
+  margin: 1rem 0;
+}
+
+#recent-buttons button {
+  margin: 0.2rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 5px;
+  border: none;
+  background-color: #4a90e2;
+  color: white;
+  cursor: pointer;
+}
+
+#recent-buttons button:hover {
+  background-color: #357ab8;
+}
+
+#clear-history {
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 5px;
+  border: none;
+  background-color: #e74c3c;
+  color: white;
+  cursor: pointer;
+}
+#clear-history:hover {
+  background-color: #c0392b;
+}
